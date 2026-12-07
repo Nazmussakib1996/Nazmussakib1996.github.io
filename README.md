@@ -1,13 +1,21 @@
-# Personal Portfolio - Nazmus Sakib
+# Nazmus Sakib Premium Portfolio
 
-Updated from the supplied CV. Includes a downloadable CV and profile image.
+Premium responsive portfolio updated from the supplied CV.
 
-## Publish on GitHub Pages
-1. Create a repository named `YOUR-USERNAME.github.io`.
-2. Upload all files from this folder to the repository root.
-3. Go to Settings > Pages.
-4. Select Deploy from a branch, `main`, and `/ (root)`.
-5. Save and wait a few minutes.
+## Upload/update on GitHub
+1. Extract this ZIP.
+2. In your `Nazmussakib1996.github.io` repository, upload and replace all files.
+3. Keep every file in the repository root, not inside a folder.
+4. Commit the changes. GitHub Pages normally refreshes in a few minutes.
+5. Open the site and press Ctrl+F5 if the old design remains cached.
 
-## Privacy choice
-The public site shows only Mirpur, Dhaka, Bangladesh. The full street address remains inside the downloadable CV. Remove the CV or edit it if you do not want that address publicly downloadable.
+## Features
+- Dark/light theme switch
+- Responsive mobile navigation
+- Scroll reveal animations and active navigation
+- Animated statistics and network visual
+- Downloadable CV
+- Copy-email action
+- Accessible reduced-motion support
+
+Note: Google Fonts are loaded online. If blocked, the site falls back to system fonts.
